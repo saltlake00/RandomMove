@@ -62,8 +62,6 @@ void AMyActor::MoveStep()
 
 	SetActorLocation(NewLocation);
 
-	SetActorLocation(NewLocation);
-
 	// 거리 누적
 	float Dist = FVector::Dist(PreviousLocation, NewLocation);
 	TotalDistance += Dist;
